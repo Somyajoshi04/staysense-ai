@@ -12,7 +12,7 @@ StaySense AI is a full-stack web application that helps homestay hosts understan
 | Resource | Link |
 |---|---|
 | 🌐 **Live Demo** | [StaySense AI](https://staysense-ai-bice.vercel.app/) |
-| 💻 **GitHub Repository** | [somyajoshi/staysense-ai](https://github.com/somyajoshi/staysense-ai) |
+| 💻 **GitHub Repository** | [Somyajoshi04/staysense-ai](https://github.com/Somyajoshi04/staysense-ai) |
 | 💼 **LinkedIn** | www.linkedin.com/in/somya-joshi |
 
 > **Submission note:** The Live Demo link above is the deployed StaySense AI frontend. The Demo Video and LinkedIn entries must only be replaced with the actual working URLs you intend to submit; no placeholder URL should remain in the final repository.
@@ -292,7 +292,7 @@ Install the following before running the project:
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/somyajoshi/staysense-ai.git
+git clone https://github.com/Somyajoshi04/staysense-ai.git
 cd staysense-ai
 ```
 
